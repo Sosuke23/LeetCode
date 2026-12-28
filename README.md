@@ -316,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/Sosuke23/LeetCode/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Sosuke23/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3951-minimum-energy-to-maintain-brightness](https://github.com/Sosuke23/LeetCode/tree/master/3951-minimum-energy-to-maintain-brightness) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sosuke23/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Sosuke23/LeetCode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Sosuke23/LeetCode/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Sosuke23/LeetCode/tree/master/4061-minimum-queen-moves-to-reach-target) |
@@ -1067,6 +1068,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3788-maximum-score-of-a-split](https://github.com/Sosuke23/LeetCode/tree/master/3788-maximum-score-of-a-split) |
 | [3904-smallest-stable-index-ii](https://github.com/Sosuke23/LeetCode/tree/master/3904-smallest-stable-index-ii) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Sosuke23/LeetCode/tree/master/3919-minimum-cost-to-move-between-indices) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sosuke23/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Recursion
 |  |
 | ------- |
